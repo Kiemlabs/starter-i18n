@@ -1,0 +1,22 @@
+{
+  "site": "https://dayreturn.example",
+  "node": true,
+  "trailingSlash": "always",
+  "redirects": [
+    {
+      "from": "/home",
+      "to": "/nl/thuis/",
+      "status": 301
+    },
+    {
+      "from": "/thuis",
+      "to": "/nl/thuis/",
+      "status": 301
+    },
+    {
+      "from": "/gent",
+      "to": "/nl/steden/gent/",
+      "status": 301
+    }
+  ]
+}

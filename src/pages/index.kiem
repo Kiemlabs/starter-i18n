@@ -1,0 +1,12 @@
+<Guide data-bind-meta="meta">
+  <template slot="head">
+    <link rel="alternate" hreflang="x-default" data-bind-href="meta.url">
+  </template>
+  <div class="chooser">
+    <img src="/gent.svg" width="760" height="490" alt="">
+    <div>
+      <h1>Belgium<br>on foot</h1>
+      <a data-each="item of meta.links" data-bind-lang="item.lang" data-bind-href="item.href">{{ item.label }} ↗</a>
+    </div>
+  </div>
+</Guide>

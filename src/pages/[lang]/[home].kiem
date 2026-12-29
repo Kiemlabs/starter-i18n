@@ -1,0 +1,15 @@
+<Guide data-bind-meta="meta">
+  <template slot="head">
+    <link rel="alternate" hreflang="x-default" data-bind-href="root">
+  </template>
+  <h1>{{ meta.labels.title }}</h1>
+  <p class="lead">{{ meta.labels.intro }}</p>
+  <div class="grid">
+    <a data-each="card of cards" data-bind-href="card.href">
+      <img data-bind-src="card.image" alt="" width="760" height="490">
+      <small>{{ card.duration }}</small>
+      <h2>{{ card.title }} ↗</h2>
+      <p>{{ card.intro }}</p>
+    </a>
+  </div>
+</Guide>

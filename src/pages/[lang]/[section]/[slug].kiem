@@ -1,0 +1,17 @@
+<Guide data-bind-meta="meta">
+  <a class="back" data-bind-href="meta.home">← {{ meta.labels.back }}</a>
+  <article>
+    <img data-bind-src="image" alt="" width="760" height="490">
+    <div>
+      <h1>{{ edition.title }}</h1>
+      <p class="lead">{{ edition.intro }}</p>
+      <p>{{ edition.story }}</p>
+      <dl>
+        <dt>{{ meta.labels.date }}</dt><dd><time data-bind-datetime="date">{{ when }}</time></dd>
+        <dt>{{ meta.labels.duration }}</dt><dd>{{ minutes }} {{ meta.labels.min }}</dd>
+        <dt>{{ meta.labels.price }}</dt><dd>{{ cost }}</dd>
+      </dl>
+      <p data-if="partial">{{ meta.labels.unavailable }}</p>
+    </div>
+  </article>
+</Guide>

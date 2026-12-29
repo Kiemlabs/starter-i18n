@@ -1,0 +1,29 @@
+<!doctype html>
+<html data-bind-lang="props.meta.lang">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ props.meta.title }}</title>
+    <meta name="description" data-bind-content="props.meta.description">
+    <link rel="canonical" data-bind-href="props.meta.url">
+    <meta property="og:url" data-bind-content="props.meta.url">
+    <meta property="og:title" data-bind-content="props.meta.title">
+    <meta property="og:description" data-bind-content="props.meta.description">
+    <meta property="og:image" data-bind-content="props.meta.image">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" data-each="translation of props.meta.links" data-bind-hreflang="translation.lang" data-bind-href="translation.url">
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#walks">{{ props.meta.labels.skip }}</a>
+    <header>
+      <a class="logo" data-bind-href="props.meta.home">Day Return</a>
+      <nav data-bind-aria-label="props.meta.labels.switcher">
+        <a data-each="item of props.meta.links" data-bind-lang="item.lang" data-bind-href="item.href" data-bind-aria-current="item.active" data-bind-aria-label="item.label">{{ item.lang }}</a>
+      </nav>
+    </header>
+    <main id="walks"><slot /></main>
+    <footer><span>{{ props.meta.labels.footer }}</span><a href="/">NL / FR / EN</a></footer>
+  </body>
+</html>
